@@ -12,7 +12,7 @@ path = "src/main.rs"
 analyzer-abstractions = { path = "../analyzer-abstractions" }
 analyzer-host = { path = "../analyzer-host" }
 xflags = "0.3.0"
-tokio = { version = "1.21.2", features = ["full"] }
+tokio = { version = "1.29.1", features = ["full"] }
 thiserror = "1.0.37"
 cancellation = "0.1.0"
 async-channel = "1.7.1"
